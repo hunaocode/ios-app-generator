@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS App Generator"
+  short_description: "从想法生成iOS应用PRD、SwiftUI代码和上架文案"
+  default_prompt: "Use $ios-app-generator to turn an iOS app idea into a PRD, SwiftUI implementation plan, localized app content, and App Store metadata."
